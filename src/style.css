@@ -1,0 +1,38 @@
+﻿*{box-sizing:border-box}body{margin:0;background:#edf2ed;color:#173d36;font:1rem/1.5 "Segoe UI",sans-serif}.login{max-width:30rem;margin:auto;padding:max(2rem,env(safe-area-inset-top)) 1.25rem}.login header{display:flex;align-items:center;gap:.7rem;font-weight:700}.login header span{font-size:2rem;color:#176953}.login section{margin-top:12vh;background:#fff;padding:clamp(1.5rem,6vw,3rem);border:1px solid #cedbd1;border-radius:1.5rem}h1{font:normal 2.4rem/1.1 Georgia,serif;margin:0 0 2rem}label{display:block;font-weight:600;margin-top:1rem}input,button{width:100%;font:inherit;border-radius:.6rem;padding:.8rem}input{margin-top:.3rem;border:1px solid #92a69b}button{border:0;margin-top:1.8rem;background:#185c4b;color:white;font-weight:700;cursor:pointer}button:disabled{opacity:.65}strong{overflow-wrap:anywhere}[role=alert]{color:#933121}
+
+.platform { display: grid; grid-template-columns: minmax(13rem, 16rem) minmax(0, 1fr); min-height: 100dvh; }
+.sidebar { display: flex; flex-direction: column; gap: 1.75rem; background: #123e34; color: white; padding: max(1.5rem, env(safe-area-inset-top)) 1rem 1.5rem; }
+.brand { font-size: 1.2rem; font-weight: 700; padding-inline: .7rem; }
+.sidebar nav { display: grid; gap: .3rem; }
+.sidebar a { color: #fff; display: block; text-decoration: none; padding: .65rem .7rem; border-radius: .5rem; }
+.sidebar a:hover, .sidebar a[aria-current="page"] { background: #286b59; }
+.account { margin-top: auto; overflow-wrap: anywhere; }
+.account button { margin-top: .5rem; background: #286b59; }
+.account [role=alert] { color: #ffd8cc; }
+.workspace { width: 100%; max-width: 78rem; padding: max(2rem, env(safe-area-inset-top)) clamp(1rem, 4vw, 3rem); }
+.panel { background: white; border: 1px solid #cedbd1; border-radius: 1rem; padding: clamp(1rem, 3vw, 1.75rem); margin-bottom: 1.25rem; }
+.panel h2 { margin: 0 0 1rem; font-size: 1.2rem; }
+.panel a { color: #185c4b; }
+.inventory-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.inventory-form label, .search { margin-top: 0; }
+.inventory-form button { width: auto; margin-top: 0; }
+.full { grid-column: 1 / -1; }
+select, textarea { width: 100%; font: inherit; border: 1px solid #92a69b; border-radius: .6rem; padding: .8rem; margin-top: .3rem; background: white; color: inherit; }
+textarea { min-height: 6rem; resize: vertical; }
+.search { max-width: 26rem; margin-bottom: 1rem; }
+.table-scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 34rem; text-align: left; }
+th, td { border-bottom: 1px solid #dbe5dd; padding: .7rem; vertical-align: top; overflow-wrap: anywhere; max-width: 20rem; }
+th { background: #edf2ed; }
+.metrics { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 0; }
+.metrics dd { font-size: 1.8rem; font-weight: 700; margin: 0; }
+@media (max-width: 48rem) {
+  .platform { grid-template-columns: minmax(0, 1fr); }
+  .sidebar { gap: .7rem; }
+  .sidebar nav { display: flex; flex-wrap: wrap; }
+  .account { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
+  .account button { width: auto; margin-top: 0; }
+}
+@media (max-width: 34rem) {
+  .inventory-form { grid-template-columns: minmax(0, 1fr); }
+}
